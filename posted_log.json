@@ -1,12 +1,61 @@
 {
   "about": "Posting log for @nadasleepinfinity (Instagram 17841455582535882). Every scheduled post checks this file BEFORE posting and writes to it: first a 'claimed' entry (pushed before the post call), then the media id after. Windsor's data can lag 30+ min, so this file is the first duplicate check.",
   "posts": [
-    {"key": "adi-nada-01", "caption_start": "Close your eyes. This is the sound before sleep.", "status": "posted", "media_id": "18127166374937639", "posted_utc": "2026-11-25T16:32:29Z"},
-    {"key": "little-souls-01", "caption_start": "A tiny bedtime story for little ones.", "status": "posted", "media_id": "17997763566063762", "posted_utc": "2026-11-28T14:31:32Z"},
-    {"key": "aum-overtone-02", "caption_start": "There's a hidden tone inside this AUM.", "status": "posted", "media_id": "18146014081720540", "posted_utc": "2026-11-30T13:25:18Z"},
-    {"key": "morning-vibes-03", "caption_start": "Good morning. Start slow.", "status": "posted", "media_id": "18110325698528345", "posted_utc": "2026-12-02T01:48:20Z"},
-    {"key": "one-slow-minute-04", "caption_start": "One slow minute. Breathe with the sound.", "status": "posted", "media_id": "17932886670181843", "posted_utc": "2026-12-03T01:47:20Z"},
-    {"key": "om-15min", "caption_start": "15 minutes of deep sleep.", "status": "posted", "media_id": "18109353128461153", "posted_utc": "2026-12-03T18:24:38Z"},
-    {"key": "moonlight-05", "caption_start": "A minute of moonlight.", "status": "posted", "media_id": "18128719612899248", "posted_utc": "2026-12-04T17:43:09Z", "note": "also posted once earlier by another route: 18440954179151340"}
+    {
+      "key": "adi-nada-01",
+      "caption_start": "Close your eyes. This is the sound before sleep.",
+      "status": "posted",
+      "media_id": "18127166374937639",
+      "posted_utc": "2026-11-25T16:32:29Z"
+    },
+    {
+      "key": "little-souls-01",
+      "caption_start": "A tiny bedtime story for little ones.",
+      "status": "posted",
+      "media_id": "17997763566063762",
+      "posted_utc": "2026-11-28T14:31:32Z"
+    },
+    {
+      "key": "aum-overtone-02",
+      "caption_start": "There's a hidden tone inside this AUM.",
+      "status": "posted",
+      "media_id": "18146014081720540",
+      "posted_utc": "2026-11-30T13:25:18Z"
+    },
+    {
+      "key": "morning-vibes-03",
+      "caption_start": "Good morning. Start slow.",
+      "status": "posted",
+      "media_id": "18110325698528345",
+      "posted_utc": "2026-12-02T01:48:20Z"
+    },
+    {
+      "key": "one-slow-minute-04",
+      "caption_start": "One slow minute. Breathe with the sound.",
+      "status": "posted",
+      "media_id": "17932886670181843",
+      "posted_utc": "2026-12-03T01:47:20Z"
+    },
+    {
+      "key": "om-15min",
+      "caption_start": "15 minutes of deep sleep.",
+      "status": "posted",
+      "media_id": "18109353128461153",
+      "posted_utc": "2026-12-03T18:24:38Z"
+    },
+    {
+      "key": "moonlight-05",
+      "caption_start": "A minute of moonlight.",
+      "status": "posted",
+      "media_id": "18128719612899248",
+      "posted_utc": "2026-12-04T17:43:09Z",
+      "note": "also posted once earlier by another route: 18440954179151340"
+    },
+    {
+      "key": "im-here-06",
+      "caption_start": "Angry right now? Stay with me for 3 minutes.",
+      "status": "claimed",
+      "claimed_utc": "2026-12-06T17:42:22Z"
+    }
   ]
 }
