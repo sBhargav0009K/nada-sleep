@@ -54,8 +54,10 @@
     {
       "key": "im-here-06",
       "caption_start": "Angry right now? Stay with me for 3 minutes.",
-      "status": "claimed",
-      "claimed_utc": "2026-12-06T17:42:22Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-06T17:42:22Z",
+      "media_id": "18132795566491557",
+      "posted_utc": "2026-12-06T17:45:31Z"
     }
   ]
 }
