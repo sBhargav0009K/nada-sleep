@@ -62,8 +62,10 @@
     {
       "key": "let-the-day-go-06",
       "caption_start": "Let the day go. Just listen for one minute.",
-      "status": "claimed",
-      "claimed_utc": "2026-12-07T17:37:19Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-07T17:37:19Z",
+      "media_id": "18149860798580364",
+      "posted_utc": "2026-12-07T17:42:51Z"
     }
   ]
 }
