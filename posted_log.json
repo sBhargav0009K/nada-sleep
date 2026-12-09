@@ -70,8 +70,10 @@
     {
       "key": "om-21-08",
       "caption_start": "Chant along. 21 Oms.",
-      "status": "claimed",
-      "claimed_utc": "2026-12-09T17:42:01Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-09T17:42:01Z",
+      "media_id": "18105102797379815",
+      "posted_utc": "2026-12-09T17:43:15Z"
     }
   ]
 }
