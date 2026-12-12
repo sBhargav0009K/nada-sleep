@@ -100,8 +100,10 @@
     {
       "key": "pause-hamsa-11",
       "caption_start": "Pause. Breathe with the sound.",
-      "status": "claimed",
-      "claimed_utc": "2026-12-12T19:17:52Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-12T19:17:52Z",
+      "media_id": "17868294093695088",
+      "posted_utc": "2026-12-12T19:21:02Z"
     }
   ]
 }
