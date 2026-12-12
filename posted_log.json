@@ -94,7 +94,7 @@
     {
       "key": "cant-sleep-11",
       "caption_start": "Can't sleep? Stay for one minute.",
-      "status": "claimed",
+      "status": "cancelled_not_posted",
       "claimed_utc": "2026-12-12T19:07:58Z"
     }
   ]
