@@ -96,6 +96,12 @@
       "caption_start": "Can't sleep? Stay for one minute.",
       "status": "cancelled_not_posted",
       "claimed_utc": "2026-12-12T19:07:58Z"
+    },
+    {
+      "key": "pause-hamsa-11",
+      "caption_start": "Pause. Breathe with the sound.",
+      "status": "claimed",
+      "claimed_utc": "2026-12-12T19:17:52Z"
     }
   ]
 }
