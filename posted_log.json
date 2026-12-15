@@ -116,8 +116,10 @@
     {
       "key": "hamsa-draws-13",
       "caption_start": "The hamsa draws every note. Breathe with it.",
-      "status": "claimed",
-      "claimed_utc": "2026-12-15T17:41:45Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-15T17:41:45Z",
+      "media_id": "18140584543768008",
+      "posted_utc": "2026-12-15T17:42:44Z"
     }
   ]
 }
