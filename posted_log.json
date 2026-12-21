@@ -148,8 +148,10 @@
     {
       "key": "chakra-series-4",
       "caption_start": "Anahata · YAM. Chakra 4 of 7",
-      "status": "claimed",
-      "claimed_utc": "2026-12-21T00:55:02Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-21T00:55:02Z",
+      "media_id": "17891099247691640",
+      "posted_utc": "2026-12-21T00:56:21Z"
     }
   ]
 }
