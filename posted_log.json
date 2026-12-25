@@ -180,8 +180,10 @@
     {
       "key": "chakra-series-6",
       "caption_start": "Ajna · OM. Chakra 6 of 7",
-      "status": "claimed",
-      "claimed_utc": "2026-12-25T00:55:42Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-25T00:55:42Z",
+      "media_id": "17962757811277726",
+      "posted_utc": "2026-12-25T00:57:15Z"
     }
   ]
 }
