@@ -205,8 +205,10 @@
     {
       "key": "mandala-of-nada",
       "caption_start": "Mandala of Nada 🕉 Each sound",
-      "status": "claimed",
-      "claimed_utc": "2026-12-28T23:38:28Z"
+      "status": "posted",
+      "claimed_utc": "2026-12-28T23:38:28Z",
+      "media_id": "18141393433812928",
+      "posted_utc": "2026-12-28T23:40:06Z"
     }
   ]
 }
