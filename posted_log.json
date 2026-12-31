@@ -209,6 +209,12 @@
       "claimed_utc": "2026-12-28T23:38:28Z",
       "media_id": "18141393433812928",
       "posted_utc": "2026-12-28T23:40:06Z"
+    },
+    {
+      "key": "newyear-2027",
+      "caption_start": "Hope your 2026 was kind to you.",
+      "status": "claimed",
+      "claimed_utc": "2026-12-31T00:31:23Z"
     }
   ]
 }
