@@ -223,8 +223,11 @@
     {
       "key": "begin-with-om-2027",
       "caption_start": "Every mantra begins with Om.",
-      "status": "claimed",
-      "claimed_utc": "2027-01-02T00:55:22Z"
+      "status": "posted",
+      "claimed_utc": "2027-01-02T00:55:22Z",
+      "media_id": "17944382709145756",
+      "video_url": "https://sbhargav0009k.github.io/nada-sleep/reels/nadasleep_begin_with_om_2027.mp4",
+      "posted_utc": "2027-01-02T00:56:44Z"
     }
   ]
 }
